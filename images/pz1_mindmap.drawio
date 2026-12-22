@@ -5,7 +5,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="d_main" value="Перенос занятия&#10;в расписании" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=26;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_main" value="Проверка выплат&#10;в Finaxis" style="rounded=0;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=25;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="592" y="336" width="256" height="138" />
         </mxCell>
         <mxCell id="d_topic0" value="Задача" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
@@ -14,70 +14,70 @@
         <mxCell id="d_topic0leaf0" value="Сократить ожидание&#10;решения" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="18" y="27" width="280" height="70" />
         </mxCell>
-        <mxCell id="d_topic0leaf1" value="Избежать пересечений&#10;в расписании" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic0leaf1" value="Выбрать состав смены&#10;поддержки" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="18" y="113" width="280" height="70" />
         </mxCell>
         <mxCell id="d_topic1" value="Границы" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="345" y="268" width="188" height="74" />
         </mxCell>
-        <mxCell id="d_topic1leaf0" value="Начало обработки&#10;при регистрации" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic1leaf0" value="Вход материалов&#10;в поддержку" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="18" y="227" width="280" height="70" />
         </mxCell>
-        <mxCell id="d_topic1leaf1" value="Публикация переноса&#10;или отказ" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic1leaf1" value="Решение по одной&#10;попытке проверки" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="18" y="313" width="280" height="70" />
         </mxCell>
-        <mxCell id="d_topic2" value="Допущения" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic2" value="Очередь" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="345" y="468" width="188" height="74" />
         </mxCell>
-        <mxCell id="d_topic2leaf0" value="Очередь по порядку&#10;поступления" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic2leaf0" value="По порядку&#10;поступления" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="18" y="427" width="280" height="70" />
         </mxCell>
         <mxCell id="d_topic2leaf1" value="Один специалист ведёт&#10;одну проверку" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="18" y="513" width="280" height="70" />
         </mxCell>
-        <mxCell id="d_topic3" value="Тип модели" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic3" value="Исходы" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="345" y="668" width="188" height="74" />
         </mxCell>
-        <mxCell id="d_topic3leaf0" value="Баланс заявок&#10;для оценки нагрузки" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic3leaf0" value="Одобрение выплаты" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="18" y="627" width="280" height="70" />
         </mxCell>
-        <mxCell id="d_topic3leaf1" value="Событийная модель&#10;для оценки сроков" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic3leaf1" value="Возврат исполнителю&#10;или в общий пул" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="18" y="713" width="280" height="70" />
         </mxCell>
         <mxCell id="d_topic4" value="Сценарии" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="907" y="68" width="188" height="74" />
         </mxCell>
-        <mxCell id="d_topic4leaf0" value="Кафедра, затем&#10;учебный отдел" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic4leaf0" value="А. Два специалиста" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1142" y="27" width="280" height="70" />
         </mxCell>
-        <mxCell id="d_topic4leaf1" value="Заявка сразу поступает&#10;в обе очереди" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic4leaf1" value="Б. Три специалиста" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1142" y="113" width="280" height="70" />
         </mxCell>
         <mxCell id="d_topic5" value="Данные" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="907" y="268" width="188" height="74" />
         </mxCell>
-        <mxCell id="d_topic5leaf0" value="Журнал заявок&#10;и графики смен" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic5leaf0" value="Время поступления&#10;и начала работы" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1142" y="227" width="280" height="70" />
         </mxCell>
-        <mxCell id="d_topic5leaf1" value="Очереди и версии&#10;расписания" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic5leaf1" value="Время и вид решения" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1142" y="313" width="280" height="70" />
         </mxCell>
         <mxCell id="d_topic6" value="Показатели" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="907" y="468" width="188" height="74" />
         </mxCell>
-        <mxCell id="d_topic6leaf0" value="Доля ответов за час&#10;и 90-й процентиль" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic6leaf0" value="Доля решений за час&#10;и 90-й процентиль" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1142" y="427" width="280" height="70" />
         </mxCell>
-        <mxCell id="d_topic6leaf1" value="Доля публикаций&#10;с пересечениями" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic6leaf1" value="Среднее ожидание&#10;до начала проверки" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1142" y="513" width="280" height="70" />
         </mxCell>
-        <mxCell id="d_topic7" value="Проверка" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic7" value="Модели" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=23;fontStyle=1;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="907" y="668" width="188" height="74" />
         </mxCell>
-        <mxCell id="d_topic7leaf0" value="Баланс поступлений&#10;и решений" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic7leaf0" value="Динамика числа&#10;открытых проверок" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1142" y="627" width="280" height="70" />
         </mxCell>
-        <mxCell id="d_topic7leaf1" value="Сравнение с журналом&#10;за другой период" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
+        <mxCell id="d_topic7leaf1" value="События по каждой&#10;попытке" style="rounded=0;absoluteArcSize=1;arcSize=26;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Helvetica;fontSize=21;fontStyle=0;fillColor=none;strokeColor=#111111;fontColor=#111111;strokeWidth=1.6;" vertex="1" parent="1">
           <mxGeometry as="geometry" x="1142" y="713" width="280" height="70" />
         </mxCell>
         <mxCell id="d_link1" edge="1" source="d_main" target="d_topic0" parent="1" style="edgeStyle=none;rounded=0;html=0;jettySize=auto;exitX=0;exitY=0.15217391304347827;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#111111;strokeWidth=1.65;endArrow=none;endSize=8;endFill=1;curved=0;">
